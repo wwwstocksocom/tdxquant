@@ -8,8 +8,8 @@ Python
 ├─ Polars          # 负责计算，大数据分析
 ├─ NumPy
 ├─ TA-Lib
-├─ Backtrader
-├─ VectorBT
+├─ Backtrader      # 量化
+├─ VectorBT        # 量化
 ├─ Matplotlib
 ├─ PyTorch         # 负责模型
 ├─ SciPy
