@@ -64,3 +64,6 @@ df["RSI"] = talib.RSI(df["close"], 14)
 
 读取json文件集合
 
+#### Parquet
+Parquet 将同一列的数据放在一起存储，从而大幅提升查询性能并减少存储占用。
+
