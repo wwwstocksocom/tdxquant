@@ -6,18 +6,18 @@
 Python
 ├─ Pandas          # 单机分析
 ├─ Polars          # 负责计算，大数据分析
-├─ NumPy
-├─ TA-Lib
+├─ NumPy           # 数学计算
+├─ SciPy           # 高级数学库
+├─ TA-Lib          # 技术指标库,负责提供MACD等
 ├─ Plotly
 ├─ Streamlit
-├─ Backtrader      # 量化
-├─ VectorBT        # 量化
+├─ Backtrader      # 量化，经典回测框架
+├─ VectorBT        # 量化，超级高速回测
 ├─ Matplotlib
-├─ PyTorch         # 负责模型
-├─ SciPy
-├─ Scikit-Learn
-├─ TensorFlow
-├─ StatsModels
+├─ PyTorch         # 负责模型，深度学习框架，Meta出品
+├─ Scikit-Learn    # 机器学习
+├─ TensorFlow      # 深度学习框架，Google出品
+├─ StatsModels     # 金融统计分析，比Sklearn更偏学术
 └─ DuckDB          # 负责查询，数据仓库分析
 ~~~
 
@@ -68,4 +68,11 @@ df["RSI"] = talib.RSI(df["close"], 14)
 
 #### Parquet
 Parquet 将同一列的数据放在一起存储，从而大幅提升查询性能并减少存储占用。
+
+
+
+## data visualization
+
+
+
 
