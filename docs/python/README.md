@@ -4,8 +4,8 @@
 ~~~
 
 Python
-├─ Pandas
-├─ Polars
+├─ Pandas          # 单机分析
+├─ Polars          # 负责计算，大数据分析
 ├─ NumPy
 ├─ TA-Lib
 ├─ Backtrader
@@ -14,7 +14,7 @@ Python
 ├─ Scikit-Learn
 ├─ TensorFlow
 ├─ StatsModels
-└─ DuckDB
+└─ DuckDB          # 负责查询，数据仓库分析
 ~~~
 
 ### pandas
