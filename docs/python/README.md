@@ -17,10 +17,25 @@ Python
 └─ DuckDB
 ~~~
 
+### pandas
+
+~~~
+import pandas as pd
+
+df = pd.read_csv("stock.csv")
+
+# 计算20日均线
+df["MA20"] = df["close"].rolling(20).mean()
+
+# 筛选涨停股票
+result = df[df["pct_chg"] > 9.8]
+
+~~~
+
 
 ### Polars
 
-比 Pandas 快很多,内存占用更少,支持多核并行
+底层是Rust实现，比 Pandas 快很多,内存占用更少,支持多核并行
 
 ~~~
 import polars as pl
