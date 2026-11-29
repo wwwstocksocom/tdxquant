@@ -9,7 +9,9 @@ Python
 ├─ NumPy
 ├─ TA-Lib
 ├─ Backtrader
-├─ PyTorch
+├─ VectorBT
+├─ Matplotlib
+├─ PyTorch         # 负责模型
 ├─ SciPy
 ├─ Scikit-Learn
 ├─ TensorFlow
