@@ -12,6 +12,59 @@ TdxQuant 以 tqcenter 行情模块为核心，主要包含以下内容：
 
 分类数据：市场类型、行业分类、自定义板块等
 
+## 通用函数
+
+### 发送消息到通达信客户端 tq.send_message(msg_str)
+
+~~~
+from tqcenter import tq
+tq.initialize(__file__)
+msg_str = "这是第一行. | 这是第二行. "
+tq.send_message(msg_str)
+
+~~~
+
+### 发送预警信号到通达信客户端 tq.send_warn
+
+~~~
+from tqcenter import tq
+tq.initialize(__file__)
+warn_res = tq.send_warn(stock_list = ['688318.SH','688318.SH','600519.SH'],
+             time_list = ['20251215141115','20251215142100','20251215143101'],
+             price_list= ['123.45','133.45','1823.45'],
+
+~~~
+
+### 发送文件到通达信客户端 tq.send_file(file)
+
+~~~
+from tqcenter import tq
+tq.initialize(__file__)
+file = "test.txt"
+tq.send_file(file)
+
+
+~~~
+
+### 发送多组数据到通达信客户端 tq.print_to_tdx
+
+~~~
+print_to_tdx(df_list:          list[pd.DataFrame] = [],
+			sp_name:          str  = "",
+			xml_filename:     str  = "",
+			jsn_filenames:    list[str] = None,
+			vertical:         int  = None,
+			horizontal:       int  = None,
+			height:           list[str | float] = None,
+			table_names:      list[str] = None) -> None:
+
+
+
+
+~~~
+
+
+
 
 ### tq.get_version()
 ~~~
@@ -2525,6 +2578,45 @@ output
   }
 ]
 ~~~
+
+## 自选股/自定义板块
+
+### 获取自定义板块列表tq.get_user_sector()
+
+~~~
+from tqcenter import tq
+tq.initialize(__file__)
+user_list = tq.get_user_sector()
+print(user_list)
+print(len(user_list))
+
+~~~
+
+~~~
+[{'Code': 'CSBK', 'Name': '测试板块'}, {'Code': 'CSBK2', 'Name': '测试板块2'}]
+
+~~~
+
+### 自定义板块添加个股tq.send_user_block()
+
+~~~
+from tqcenter import tq
+tq.initialize(__file__)
+zxg_result = tq.send_user_block(block_code='CSBK', stock_list=["600000.SH","600004.SH","000001.SZ","000002.SZ"])
+
+~~~
+
+### 获取股票ctrl+q标记文字tq.get_stock_mark
+
+~~~
+from tqcenter import tq
+mk = tq.get_stock_mark(
+stock_list=['688318.SH', '600006.SH'],
+)
+print(mk)
+
+~~~
+
 
 
 
