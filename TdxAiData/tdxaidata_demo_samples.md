@@ -56,9 +56,9 @@ output
 
 ~~~
 
-### 获取股票历史分笔成交get_tick_data (没有五档数据)
+### 3. 获取股票历史分笔成交get_tick_data (没有五档数据)
 
-3. 获取2000年时股票的历史分笔成交
+获取2000年时股票的历史分笔成交
 ~~~
 import pandas as pd
 from tdxaidata import tqs
