@@ -27,6 +27,40 @@ print(stock_list_data)
 
 ## TdxAiData特有函数
 
+### 获取股票历史分笔成交get_tick_data (没有五档数据)
+
+3. 获取2000年时股票的历史分笔成交
+~~~
+import pandas as pd
+from tdxaidata import tqs
+
+ticks = tqs.get_tick_data(
+    stock_code="000001.SZ",
+    date="20000609",
+    startxh=0,
+    wantnum=1800
+)
+print(ticks)
+~~~
+output
+~~~
+     BSFlag  Price    Time Volume
+0         0  18.89  093000    317
+1         0  18.90  093000   1032
+2         1  18.90  093000     39
+3         1  18.90  093000      4
+4         0  18.93  093100     29
+...     ...    ...     ...    ...
+1371      1  18.35  145900      7
+1372      1  18.35  145900     61
+1373      0  18.35  145900     25
+1374      0  18.35  145900     23
+1375      0  18.35  145900      6
+
+[1376 rows x 4 columns]
+~~~
+
+
 ### F10股票综合信息
 
 ~~~
@@ -55,3 +89,13 @@ output
 }
 
 ~~~
+
+
+
+
+
+
+
+
+
+https://help.tdx.com.cn/quant/
