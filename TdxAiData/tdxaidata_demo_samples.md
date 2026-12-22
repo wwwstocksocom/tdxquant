@@ -56,6 +56,9 @@ output
 
 ~~~
 
+see:https://help.tdx.com.cn/quant/docs/markdown/mindoc-1hjbidnohpjn4/mindoc-1ho92iob82c58.html
+
+
 ### 3. 获取股票历史分笔成交get_tick_data (没有五档数据)
 
 获取2000年时股票的历史分笔成交
